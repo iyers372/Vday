@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>For Keyaan 💌</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Intro overlay -->
+  <div id="intro" class="intro">
+    <p id="intro-text" class="intro-text"></p>
+  </div>
+
+  <!-- Background layer -->
+  <div id="bg-image" aria-hidden="true"></div>
+
+  <!-- Confetti canvas -->
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- Main UI -->
+  <main class="stage" id="stage" hidden>
+    <section class="card" id="card">
+      <div class="card-inner">
+        <div class="card-media" id="card-media">
+          <img id="card-img" alt="Memory photo" />
+        </div>
+
+        <div class="card-text">
+          <p id="card-message"></p>
+        </div>
+
+        <div class="card-controls" id="nav-controls">
+          <button class="btn" id="prev-btn" type="button">← Back</button>
+          <div class="dots" id="dots"></div>
+          <button class="btn" id="next-btn" type="button">Next →</button>
+        </div>
+
+        <!-- Valentine question area (ONLY shows on final card via JS) -->
+        <div class="valentine-controls" id="valentine-controls" hidden>
+          <h2 class="question">Will you be my Valentine? 💖</h2>
+
+          <div class="yn-wrap" id="yn-wrap">
+            <button class="btn yes" id="yes-btn" type="button">Yes</button>
+            <button class="btn no" id="no-btn" type="button">No</button>
+          </div>
+
+          <p class="hint">Choose wisely 😌</p>
+        </div>
+
+        <!-- NOTE: The end-message overlay is created dynamically by JS:
+             <div id="end" class="end"><p id="end-text" class="end-text"></p></div>
+        -->
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
