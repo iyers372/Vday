@@ -4,7 +4,7 @@
 const cards = [
   { img: "imgs/1.jpg", message: "Remember the day we first met? You told me I looked homeless cause i was wearing a sweatshirt with sweatpants, then I took the sweatshirt off and you were like oH tHAT's wHy. You talked for 1.5 HOURS JUST TO ANNOY ME THAT DAY." },
   { img: "imgs/2.jpg", message: "Us and cars are always fun when you're driving. Except for Inox parking lot, not that. And also not me driving cause you scare the shit out of me when you randomly change the gear to neutral. PS: Still gonna give you boners in the car and kiss you at red lights." },
-  { img: "imgs/3.jpg", message: "I'm always going to HARASS you when you try to sleep, and then take pics of you wghen you fall asleep anyway" },
+  { img: "imgs/3.jpg", message: "I'm always going to HARASS you when you try to sleep, and then take pics of you when you fall asleep anyway" },
   { img: "imgs/4.jpg", message: "Remember all the marker fights where I so clearly beat you ? I love them too. I also love that you cleaned me up after :P" },
   { img: "imgs/5.jpg", message: "If we can get through the menu at Aer, we can get through anything. ChatGPT for the win. Eventhough we ended up ordering fries and plain pizza LOL" },
   { img: "imgs/6.jpg", message: "Left cheek, right cheek, forehead, nose, lips. This is one of my favorite things that you do for me, and I will always want you to do it just ONE LAST TIME. " },
